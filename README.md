@@ -6,8 +6,6 @@ Halmstad, Sweden · Halmstad University
 
 I am a second-year Applied AI student interested in building practical software and data-driven solutions. My studies focus on machine learning, data science, and programming, with an emphasis on applying these skills to real-world problems.
 
-I am open to part-time opportunities in AI, IT, data science, and software development alongside my studies.
-
 **[Explore my portfolio website](https://itshamodi2005.github.io/portfolio-website/)** · Five interactive learning demos, four public-data experiments and source code.
 
 ## Technical skills
