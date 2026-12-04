@@ -1,23 +1,41 @@
-# 👋 Hi, I'm Mohamad Abbas
+# Hi, I'm Mohamad Abbas 👋
 
-## 💻 About Me
-- Student at **Halmstad University**, specializing in **Applied Artificial Intelligence**.  
-- Passionate about software development and intelligent solutions.  
-- Focused on writing clean, scalable, and efficient code with attention to detail.  
+**Applied Artificial Intelligence Student | Python · Machine Learning · Software Development**
 
-## 🔧 Technical Skills
-- **Programming Languages:** C#, Java, Python  
-- **Web Development:** HTML, CSS, SQL  
-- Experience in building practical projects and applying best practices in coding and design.  
+Halmstad, Sweden · Halmstad University
 
-## 🎓 Education
-- Currently studying **Artificial Intelligence** with a strong interest in bridging theory with real-world applications.  
-- Fluent in English, enabling me to access and apply the latest research and technical resources.  
+I am a second-year Applied AI student interested in building practical software and data-driven solutions. My studies focus on machine learning, data science, and programming, with an emphasis on applying these skills to real-world problems.
 
-## 🎮 Personal Interests
-- Enjoy playing **CS:GO** as a hobby — it helps improve teamwork and fast decision-making.  
+I am open to part-time opportunities in AI, IT, data science, and software development alongside my studies.
 
-## 📫 Contact
-- **Email:** its.hamodi2005@gmail.com  
+## Technical skills
 
----
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, C#, Java |
+| Machine Learning & Data Science | NumPy, pandas, scikit-learn, PyTorch |
+| Web & Databases | HTML, CSS, SQL |
+| Development Tools | Git, GitHub |
+
+## Selected projects
+
+| Project | Description |
+| --- | --- |
+| [HamodIDM](https://github.com/itshamodi2005/HamodIDM) | Python-based media download utility packaged for Windows using yt-dlp, FFmpeg and PyInstaller. |
+| [Code Dojo](https://github.com/itshamodi2005/code-dojo) | A collection of small Python programming exercises, including a bank account simulator and a number guessing game. |
+
+## Current learning focus
+
+- Machine learning: classification, regression, clustering and model evaluation
+- Deep learning with PyTorch
+- Data analysis and time-series forecasting
+- Building reproducible, well-documented Python projects
+
+## Education
+
+**Halmstad University** — Applied Artificial Intelligence
+
+## Contact
+
+[Email](mailto:its.hamodi2005@gmail.com)
+
