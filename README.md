@@ -22,7 +22,7 @@ I am open to part-time opportunities in AI, IT, data science, and software devel
 | Project | Description |
 | --- | --- |
 | [HamodIDM](https://github.com/itshamodi2005/HamodIDM) | Python-based media download utility packaged for Windows using yt-dlp, FFmpeg and PyInstaller. |
-| [Code Dojo](https://github.com/itshamodi2005/code-dojo) | A collection of small Python programming exercises, including a bank account simulator and a number guessing game. |
+| [Applied AI Lab](https://github.com/itshamodi2005/code-dojo) | AI-assisted learning prototypes: NLP support ticket routing and retail demand forecasting, with interactive Streamlit dashboards and evaluation on synthetic data. |
 
 ## Current learning focus
 
