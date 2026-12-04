@@ -26,6 +26,7 @@ I am open to part-time opportunities in AI, IT, data science, and software devel
 | [Industrial Fault Risk Lab](https://github.com/itshamodi2005/predictive-maintenance) · [Live demo](https://mohamad-predictive-maintenance.streamlit.app/) | AI-assisted industrial machine learning prototype with simulated sensor data, random forest classification and threshold analysis. |
 | [Retail Intelligence](https://github.com/itshamodi2005/business-intelligence-dashboard) · [Live demo](https://mohamad-bi-dashboard.streamlit.app/) | AI-assisted SQL analytics dashboard with fictional retail transactions, interactive KPIs, filters and CSV export. |
 | [Document Intelligence Assistant](https://github.com/itshamodi2005/ai-document-assistant) · [Live demo](https://mohamad-document-assistant.streamlit.app/) | AI-assisted PDF/TXT evidence retrieval with TF-IDF and page references; optional local Ollama RAG. The public demo does not generate LLM answers. |
+| [Surface Inspection Lab](https://github.com/itshamodi2005/computer-vision-quality-control) · [Live demo](https://mohamad-quality-control.streamlit.app/) | AI-assisted computer vision prototype for synthetic surface inspection using image features and random forest classification. |
 
 ## Current learning focus
 
