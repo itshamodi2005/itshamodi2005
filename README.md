@@ -8,6 +8,8 @@ I am a second-year Applied AI student interested in building practical software 
 
 I am open to part-time opportunities in AI, IT, data science, and software development alongside my studies.
 
+**[Explore my portfolio website](https://itshamodi2005.github.io/portfolio-website/)** · Five interactive learning demos and source code.
+
 ## Technical skills
 
 | Area | Technologies |
