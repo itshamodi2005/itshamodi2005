@@ -45,5 +45,5 @@ The projects are AI-assisted learning work. Live demos use fictional or simulate
 
 ## Contact
 
-[Email](mailto:its.hamodi2005@gmail.com)
+[Email](mailto:its.hamodi2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamadabbas05/)
 
